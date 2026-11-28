@@ -1,0 +1,18 @@
+{
+  "id": "20261128085622-3f0e261d",
+  "created_at": "2026-11-28T08:56:22.048Z",
+  "last_seen": "2026-11-28T08:56:22.048Z",
+  "status": "new",
+  "occurrences": 1,
+  "instance_id": "395702c86c384631a0273881a4265475",
+  "version": "1.00.10",
+  "title": "KeyboardInterrupt: ",
+  "description": "Traceback (most recent call last):\n  File \"C:\\Users\\Yuri\\Desktop\\Проект\\memory\\sleep_manager.py\", line 62, in eventFilter\n    def eventFilter(self, watched, event):\n    \nKeyboardInterrupt\n",
+  "details": {
+    "os": "Windows 11",
+    "architecture": "AMD64",
+    "python": "3.14.6",
+    "source": "main_thread"
+  },
+  "has_diagnostics": false
+}
