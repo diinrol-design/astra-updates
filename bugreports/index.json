@@ -2,6 +2,24 @@
   "schema_version": 1,
   "items": [
     {
+      "id": "20261216102003-bf0fc14b",
+      "created_at": "2026-12-16T10:20:03.893Z",
+      "last_seen": "2026-12-16T10:20:03.893Z",
+      "status": "new",
+      "occurrences": 1,
+      "instance_id": "395702c86c384631a0273881a4265475",
+      "version": "1.00.11",
+      "title": "NameError: cannot access free variable 'QMessageBox' where it is not associated with a value in enclosing scope",
+      "description": "Traceback (most recent call last):\n  File \"C:\\Users\\Yuri\\Desktop\\Проект\\gui\\app.py\", line 220, in show_schedule_approval\n    box = QMessageBox(window)\n          ^^^^^^^^^^^\nNameError: cannot access free variable 'QMessageBox' where it is not associated with a value in enclosing scope\n",
+      "details": {
+        "os": "Windows 11",
+        "architecture": "AMD64",
+        "python": "3.14.6",
+        "source": "main_thread"
+      },
+      "has_diagnostics": false
+    },
+    {
       "id": "20261215123043-6d566101",
       "created_at": "2026-12-15T12:30:43.855Z",
       "last_seen": "2026-12-15T12:30:43.855Z",
@@ -15968,5 +15986,5 @@
       "has_diagnostics": false
     }
   ],
-  "updated_at": "2026-12-15T12:30:46.350Z"
+  "updated_at": "2026-12-16T10:20:06.904Z"
 }
