@@ -2,6 +2,24 @@
   "schema_version": 1,
   "items": [
     {
+      "id": "20261220101259-f11c1c2e",
+      "created_at": "2026-12-20T10:12:59.799Z",
+      "last_seen": "2026-12-20T10:12:59.799Z",
+      "status": "new",
+      "occurrences": 1,
+      "instance_id": "395702c86c384631a0273881a4265475",
+      "version": "1.00.11",
+      "title": "FileNotFoundError: [WinError 2] Не удается найти указанный файл: 'C:\\\\Users\\\\Yuri\\\\AppData\\\\Local\\\\AstraDesktop\\\\chats\\\\d4d2ff6b989e4b05b630534c2676bb6c.json.tmp' -> 'C:\\\\Users\\\\Yuri\\\\AppData\\\\Local\\\\",
+      "description": "Traceback (most recent call last):\n  File \"C:\\Users\\Yuri\\Desktop\\Проект\\gui\\chat_widget.py\", line 5780, in _on_codex_agent_completed\n    saved = self.chat_store.append_message(\n        chat_id=chat_id, role=\"assistant\", text=final_text,\n        author=AppSettings().assistant_name(), preparation=preparation,\n        attachments=generated_attachments,\n    )\n  File \"C:\\Users\\Yuri\\Desktop\\Проект\\gui\\chat_store.py\", line 400, in append_message\n    self._atomic_write(self._chat_path(chat_id), chat)\n    ~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"C:\\Users\\Yuri\\Desktop\\Проект\\gui\\chat_store.py\", line 141, in _atomic_write\n    temp_path.replace(path)\n    ~~~~~~~~~~~~~~~~~^^^^^^\n  File \"C:\\Users\\Yuri\\AppData\\Local\\Python\\pythoncore-3.14-64\\Lib\\pathlib\\__init__.py\", line 1091, in replace\n    os.replace(self, target)\n    ~~~~~~~~~~^^^^^^^^^^^^^^\nFileNotFoundError: [WinError 2] Не удается найти указанный файл: 'C:\\\\Users\\\\Yuri\\\\AppData\\\\Local\\\\AstraDesktop\\\\chats\\\\d4d2ff6b989e4b05b630534c2676bb6c.json.tmp' -> 'C:\\\\Users\\\\Yuri\\\\AppData\\\\Local\\\\AstraDesktop\\\\chats\\\\d4d2ff6b989e4b05b630534c2676bb6c.json'\n",
+      "details": {
+        "os": "Windows 11",
+        "architecture": "AMD64",
+        "python": "3.14.6",
+        "source": "main_thread"
+      },
+      "has_diagnostics": false
+    },
+    {
       "id": "20261220095703-01fb1465",
       "created_at": "2026-12-20T09:57:03.954Z",
       "last_seen": "2026-12-20T09:57:03.954Z",
@@ -16184,5 +16202,5 @@
       "has_diagnostics": false
     }
   ],
-  "updated_at": "2026-12-20T09:57:05.787Z"
+  "updated_at": "2026-12-20T10:13:01.816Z"
 }
