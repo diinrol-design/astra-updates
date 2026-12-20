@@ -2,6 +2,24 @@
   "schema_version": 1,
   "items": [
     {
+      "id": "20261220163747-7bdfec42",
+      "created_at": "2026-12-20T16:37:47.510Z",
+      "last_seen": "2026-12-20T16:37:47.510Z",
+      "status": "new",
+      "occurrences": 1,
+      "instance_id": "395702c86c384631a0273881a4265475",
+      "version": "1.00.11",
+      "title": "OSError: [Errno 28] No space left on device",
+      "description": "OSError: [Errno 28] No space left on device\n\nDuring handling of the above exception, another exception occurred:\n\nTraceback (most recent call last):\n  File \"C:\\Users\\Yuri\\Desktop\\Проект\\gui\\chat_widget.py\", line 5666, in _on_codex_agent_completed\n    self._on_codex_agent_failed(\n    ~~~~~~~~~~~~~~~~~~~~~~~~~~~^\n        str(getattr(result, \"error\", \"\") or getattr(result, \"status\", \"Codex завершился с ошибкой\")),\n        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n        result=result,\n        ^^^^^^^^^^^^^^\n    )\n    ^\n  File \"C:\\Users\\Yuri\\Desktop\\Проект\\gui\\chat_widget.py\", line 5943, in _on_codex_agent_failed\n    message = self.chat_store.append_message(\n        chat_id=chat_id, role=\"error\", text=final_text, author=\"Ошибка\",\n        preparation=preparation,\n    )\n  File \"C:\\Users\\Yuri\\Desktop\\Проект\\gui\\chat_store.py\", line 400, in append_message\n    self._atomic_write(self._chat_path(chat_id), chat)\n    ~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"C:\\Users\\Yuri\\Desktop\\Проект\\gui\\chat_store.py\", line 130, in _atomic_write\n    temp_path.write_text(\n    ~~~~~~~~~~~~~~~~~~~~^\n        json.dumps(\n        ^^^^^^^^^^^\n    ...<4 lines>...\n        encoding=\"utf-8\",\n        ^^^^^^^^^^^^^^^^^\n    )\n    ^\n  File \"C:\\Users\\Yuri\\AppData\\Local\\Python\\pythoncore-3.14-64\\Lib\\pathlib\\__init__.py\", line 809, in write_text\n    with self.open(mode='w', encoding=encoding, errors=errors, newline=newline) as f:\n         ~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nOSError: [Errno 28] No space left on device\n",
+      "details": {
+        "os": "Windows 11",
+        "architecture": "AMD64",
+        "python": "3.14.6",
+        "source": "main_thread"
+      },
+      "has_diagnostics": false
+    },
+    {
       "id": "20261220152812-773e10b9",
       "created_at": "2026-12-20T15:28:12.112Z",
       "last_seen": "2026-12-20T15:28:12.112Z",
@@ -16220,5 +16238,5 @@
       "has_diagnostics": false
     }
   ],
-  "updated_at": "2026-12-20T15:28:14.372Z"
+  "updated_at": "2026-12-20T16:37:49.919Z"
 }
