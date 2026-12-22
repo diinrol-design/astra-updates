@@ -2,6 +2,24 @@
   "schema_version": 1,
   "items": [
     {
+      "id": "20261222201209-b00902d0",
+      "created_at": "2026-12-22T20:12:09.333Z",
+      "last_seen": "2026-12-22T20:12:09.333Z",
+      "status": "new",
+      "occurrences": 1,
+      "instance_id": "6b76217a55f7455caaf28ed47ca6d7e8",
+      "version": "1.00.11",
+      "title": "NameError: name 'matches_selected_local_model' is not defined",
+      "description": "Traceback (most recent call last):\n  File \"/home/yurec/Рабочий стол/Проект/gui/widgets/input_bar.py\", line 194, in <lambda>\n    btn.clicked.connect(lambda checked=False, mid=model_id: self._on_model_clicked(mid))\n                                                            ^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/home/yurec/Рабочий стол/Проект/gui/widgets/input_bar.py\", line 235, in _on_model_clicked\n    self._model_selected_callback(model_id)\n  File \"/home/yurec/Рабочий стол/Проект/gui/widgets/input_bar.py\", line 2043, in _on_model_selected_from_menu\n    and matches_selected_local_model(snapshot, \"embedded\", model_id)\n        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nNameError: name 'matches_selected_local_model' is not defined\n",
+      "details": {
+        "os": "Linux 7.0.0-44-generic",
+        "architecture": "x86_64",
+        "python": "3.12.3",
+        "source": "main_thread"
+      },
+      "has_diagnostics": false
+    },
+    {
       "id": "20261222195352-1ac6a023",
       "created_at": "2026-12-22T19:53:52.203Z",
       "last_seen": "2026-12-22T19:53:52.203Z",
@@ -16382,5 +16400,5 @@
       "has_diagnostics": false
     }
   ],
-  "updated_at": "2026-12-22T19:53:54.141Z"
+  "updated_at": "2026-12-22T20:12:12.121Z"
 }
