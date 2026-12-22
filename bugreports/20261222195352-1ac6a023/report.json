@@ -1,0 +1,18 @@
+{
+  "id": "20261222195352-1ac6a023",
+  "created_at": "2026-12-22T19:53:52.203Z",
+  "last_seen": "2026-12-22T19:53:52.203Z",
+  "status": "new",
+  "occurrences": 1,
+  "instance_id": "6b76217a55f7455caaf28ed47ca6d7e8",
+  "version": "1.00.11",
+  "title": "AttributeError: module 'os' has no attribute 'startfile'",
+  "description": "Traceback (most recent call last):\n  File \"/home/yurec/Рабочий стол/Проект/gui/widgets/models_dialog.py\", line 698, in open_models_folder\n    os.startfile(path)\n    ^^^^^^^^^^^^\nAttributeError: module 'os' has no attribute 'startfile'\n",
+  "details": {
+    "os": "Linux 7.0.0-44-generic",
+    "architecture": "x86_64",
+    "python": "3.12.3",
+    "source": "main_thread"
+  },
+  "has_diagnostics": false
+}
