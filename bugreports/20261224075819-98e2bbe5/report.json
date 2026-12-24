@@ -1,0 +1,18 @@
+{
+  "id": "20261224075819-98e2bbe5",
+  "created_at": "2026-12-24T07:58:19.156Z",
+  "last_seen": "2026-12-24T07:58:19.156Z",
+  "status": "new",
+  "occurrences": 1,
+  "instance_id": "4f440e4beb724b2484b19e5d2d546b7c",
+  "version": "1.00.11",
+  "title": "UnboundLocalError: cannot access local variable 'json' where it is not associated with a value",
+  "description": "Traceback (most recent call last):\n  File \"C:\\Users\\Yuri\\Desktop\\Проект\\gui\\chat_widget.py\", line 2671, in _update_agent_progress\n    payload = json.loads(detail)\n              ^^^^\nUnboundLocalError: cannot access local variable 'json' where it is not associated with a value\n",
+  "details": {
+    "os": "Windows 11",
+    "architecture": "AMD64",
+    "python": "3.14.11",
+    "source": "main_thread"
+  },
+  "has_diagnostics": false
+}
