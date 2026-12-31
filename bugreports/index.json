@@ -2,6 +2,24 @@
   "schema_version": 1,
   "items": [
     {
+      "id": "20261231123714-4bbc73dd",
+      "created_at": "2026-12-31T12:37:14.156Z",
+      "last_seen": "2026-12-31T12:37:14.156Z",
+      "status": "new",
+      "occurrences": 1,
+      "instance_id": "3a17198c34a84fdcbf428880c0d362be",
+      "version": "1.00.11",
+      "title": "AttributeError: 'AppSettings' object has no attribute 'auto_performance_enabled'",
+      "description": "Traceback (most recent call last):\n  File \"C:\\Users\\Yuri\\Desktop\\Проект\\gui\\main_window.py\", line 1057, in open_settings\n    self.settings_dialog = SettingsDialog(parent=self)\n                           ~~~~~~~~~~~~~~^^^^^^^^^^^^^\n  File \"C:\\Users\\Yuri\\Desktop\\Проект\\gui\\widgets\\settings_dialog.py\", line 901, in __init__\n    self.reload()\n    ~~~~~~~~~~~^^\n  File \"C:\\Users\\Yuri\\Desktop\\Проект\\gui\\widgets\\settings_dialog.py\", line 1106, in reload\n    self.auto_performance_checkbox.setChecked(self.store.auto_performance_enabled())\n                                              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nAttributeError: 'AppSettings' object has no attribute 'auto_performance_enabled'\n",
+      "details": {
+        "os": "Windows 11",
+        "architecture": "AMD64",
+        "python": "3.14.6",
+        "source": "main_thread"
+      },
+      "has_diagnostics": false
+    },
+    {
       "id": "20261231083008-83b563bb",
       "created_at": "2026-12-31T08:30:08.349Z",
       "last_seen": "2026-12-31T08:30:08.349Z",
@@ -16580,5 +16598,5 @@
       "has_diagnostics": false
     }
   ],
-  "updated_at": "2026-12-31T08:30:10.347Z"
+  "updated_at": "2026-12-31T12:37:16.138Z"
 }
