@@ -2,6 +2,24 @@
   "schema_version": 1,
   "items": [
     {
+      "id": "20270102062218-9fa6e20c",
+      "created_at": "2027-01-02T06:22:18.437Z",
+      "last_seen": "2027-01-02T06:22:18.437Z",
+      "status": "new",
+      "occurrences": 1,
+      "instance_id": "3a17198c34a84fdcbf428880c0d362be",
+      "version": "1.00.11",
+      "title": "NameError: name 'matches_selected_local_model' is not defined",
+      "description": "Traceback (most recent call last):\n  File \"C:\\Users\\Yuri\\Desktop\\Проект\\gui\\widgets\\input_bar.py\", line 194, in <lambda>\n    btn.clicked.connect(lambda checked=False, mid=model_id: self._on_model_clicked(mid))\n                                                            ~~~~~~~~~~~~~~~~~~~~~~^^^^^\n  File \"C:\\Users\\Yuri\\Desktop\\Проект\\gui\\widgets\\input_bar.py\", line 235, in _on_model_clicked\n    self._model_selected_callback(model_id)\n    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^\n  File \"C:\\Users\\Yuri\\Desktop\\Проект\\gui\\widgets\\input_bar.py\", line 2043, in _on_model_selected_from_menu\n    and matches_selected_local_model(snapshot, \"embedded\", model_id)\n        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nNameError: name 'matches_selected_local_model' is not defined\n",
+      "details": {
+        "os": "Windows 11",
+        "architecture": "AMD64",
+        "python": "3.14.6",
+        "source": "main_thread"
+      },
+      "has_diagnostics": false
+    },
+    {
       "id": "20270101090846-9fb18704",
       "created_at": "2027-01-01T09:08:46.992Z",
       "last_seen": "2027-01-01T09:08:46.992Z",
@@ -16670,5 +16688,5 @@
       "has_diagnostics": false
     }
   ],
-  "updated_at": "2027-01-01T09:08:49.308Z"
+  "updated_at": "2027-01-02T06:22:20.305Z"
 }
